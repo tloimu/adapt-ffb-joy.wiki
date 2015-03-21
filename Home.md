@@ -17,10 +17,10 @@ Work is going on to extend the support to MS Sidewinder Force Feedback Wheel als
 Documentation and code for adapting various force feedback (FFB) effect protocols to USB-devices. Useful for pointing devices like joysticks.
 
 The project's Wiki contains:
-  * [Project Plan](blob/wiki/Project.md) and to-do-list
-  * [Links to related information](RelatedInfo.md)  to get you started
-  * [Document of MS Sidewinder force feedback MIDI protocol](SidewinderFFBMIDI.md) as of been reverse engineered
-  * [USB HID descriptor with force feedback](USBFfbHid.md) development page
+  * [Project Plan](https://github.com/tloimu/adapt-ffb-joy/blob/wiki/Project.md) and to-do-list
+  * [Links to related information](https://github.com/tloimu/adapt-ffb-joy/blob/wiki/RelatedInfo.md)  to get you started
+  * [Document of MS Sidewinder force feedback MIDI protocol](https://github.com/tloimu/adapt-ffb-joy/blob/wiki/SidewinderFFBMIDI.md) as of been reverse engineered
+  * [USB HID descriptor with force feedback](https://github.com/tloimu/adapt-ffb-joy/blob/wiki/USBFfbHid.md) development page
 
 The first implementation targeted Microsoft Sidewinder Force Feedback Pro (FFP) joystick and integrated it with [3DP-Vert-project](http://code.google.com/p/sw3dprousb) to make it a full featured USB-adapter for the FFP. Thus, the microcontroller platform of choice is now AVR (Teensy 2.0, in fact), although most of the code and documentation should be made easily portable to other platforms too. There is already another project to make [the adapter as a library for Arduino](http://code.google.com/p/sidewinder-arduino/).
 
