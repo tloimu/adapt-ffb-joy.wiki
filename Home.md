@@ -17,7 +17,7 @@ Work is going on to extend the support to MS Sidewinder Force Feedback Wheel als
 Documentation and code for adapting various force feedback (FFB) effect protocols to USB-devices. Useful for pointing devices like joysticks.
 
 The project's Wiki contains:
-  * [Project Plan](Project.md) and to-do-list
+  * [Project Plan](blob/wiki/Project.md) and to-do-list
   * [Links to related information](RelatedInfo.md)  to get you started
   * [Document of MS Sidewinder force feedback MIDI protocol](SidewinderFFBMIDI.md) as of been reverse engineered
   * [USB HID descriptor with force feedback](USBFfbHid.md) development page
