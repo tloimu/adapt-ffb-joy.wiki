@@ -12,6 +12,8 @@ Work is going on to extend the support to MS Sidewinder Force Feedback Wheel als
 
 [Here are the building instructions](https://github.com/tloimu/adapt-ffb-joy/blob/wiki/HowToBuild.md) with images and circuit diagrams. This project offers instructions only. If you want someone else to build it for you, you need to look for volunteers outside of these project pages - sorry.
 
+[Troubleshooting Guide](https://github.com/tloimu/adapt-ffb-joy/blob/wiki/Troubleshooting.md)
+
 # About the Project #
 
 Documentation and code for adapting various force feedback (FFB) effect protocols to USB-devices. Useful for pointing devices like joysticks.
